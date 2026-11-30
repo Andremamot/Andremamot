@@ -2,6 +2,15 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=0969DA&vCenter=true&width=640&lines=Software+developer+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Computer+vision+%C2%B7+AI+apps;Building+fun+stuff+after+hours" alt="Typing intro" /></a>
 
+### 👨‍💻 About me
+
+- 🔭 I like making cameras understand things — from tomatoes to faces.
+- 🤖 Turning LLMs into small, useful apps people actually click.
+- 🐧 Daily driver: Arch-based Linux, terminal first, Figma for every UI before code.
+- 🌱 Learning now: on-device AI (TFLite, INT8), Rust.
+- 💬 Ask me about: OpenCV, Python GUIs, Flutter.
+- ⚡ Fun fact: I sketch UI in Figma before I write a single line.
+
 ### 🛠 Side projects
 
 | | | |
@@ -11,6 +20,15 @@
 ### Stack
 
 [![Stack](https://skillicons.dev/icons?i=c,cpp,py,js,flutter,opencv,tensorflow,linux,git,figma)](https://skillicons.dev)
+
+### 📊 GitHub stats
+
+<p>
+  <img height="165" src="https://streak-stats.demolab.com?user=Andremamot&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Andremamot&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+</p>
+
+> ☕ *"Make it work, make it right, make it fast."*
 
 ### 🎮 Pac-Man eats my contributions
 
