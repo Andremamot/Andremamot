@@ -28,7 +28,7 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Andremamot&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
 
-> ☕ *"Make it work, make it right, make it fast."*
+
 
 ### 🎮 Pac-Man eats my contributions
 
